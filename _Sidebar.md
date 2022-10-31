@@ -1,3 +1,3 @@
 - [Home](home)
-- [Plans after High School](plansAfterHS)
+- [My College Plan](myCollegePlan)
 - [Plans after College](plansAfterCollege) 

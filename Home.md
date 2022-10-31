@@ -6,4 +6,4 @@
 
 #### Navigation 
 * [My College Plan](myCollegePlan)
-* [My Applied Doctorate Plan](myAppliedDoctoratePlan)
+* [My Plans after college](myPlansAfterCollege)

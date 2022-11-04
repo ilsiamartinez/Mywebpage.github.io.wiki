@@ -2,7 +2,9 @@
 
 ## My dream career is to become a Veterinarian.
 
-### Here is my favorite veterinary (https://allanimalsvetclinic.com/wp-content/uploads/2020/11/AAVC-Logo_Master_1000px.png) logo!
+### Level 3
+
+Here is my favorite veterinary [logo!](https://allanimalsvetclinic.com/wp-content/uploads/2020/11/AAVC-Logo_Master_1000px.png)
 
 #### Navigation 
 * [My College Plan](myCollegePlan)
